@@ -1,0 +1,10 @@
+config:
+  aws:region: us-east-1
+  iac-homework-pulumi:project: iac-homework
+  iac-homework-pulumi:environment: dev
+  iac-homework-pulumi:stackId: student01
+  iac-homework-pulumi:ownerName: Tu Nombre
+  iac-homework-pulumi:vpcCidr: 10.20.0.0/16
+  iac-homework-pulumi:publicSubnetCidr: 10.20.1.0/24
+  iac-homework-pulumi:instanceType: t3.micro
+  iac-homework-pulumi:allowedHttpCidr: 0.0.0.0/0

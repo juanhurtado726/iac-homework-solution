@@ -1,0 +1,3 @@
+name: iac-homework-pulumi
+runtime: nodejs
+description: Bonus Pulumi version of the IaC homework using AWS EC2.
