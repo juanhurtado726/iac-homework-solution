@@ -1,7 +1,8 @@
+#!/bin/bash
 set -euxo pipefail
 
-dnf update -y
-dnf install -y nginx
+yum update -y
+yum install -y nginx
 
 cat > /usr/share/nginx/html/index.html <<'HTML'
 <!doctype html>
@@ -10,20 +11,12 @@ cat > /usr/share/nginx/html/index.html <<'HTML'
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>IaC Homework</title>
-    <style>
-      body { font-family: Arial, sans-serif; margin: 4rem; }
-      main { max-width: 760px; }
-      h1 { line-height: 1.2; }
-    </style>
   </head>
   <body>
-    <main>
-      <h1>Hi, I am ${owner_name} and this is my IaC</h1>
-      <p>This page was deployed with Terraform, Terraform Cloud, AWS EC2, a VPC, a public subnet, an internet gateway, routes, and a security group.</p>
-    </main>
+    <h1>Hi, I am ${owner_name} and this is my IaC</h1>
   </body>
 </html>
 HTML
 
 systemctl enable nginx
-systemctl restart nginx
+systemctl start nginx
